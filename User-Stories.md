@@ -59,4 +59,20 @@ As a logged in user, I want to log out via an easy to find log out button on the
 * As a logged out user, I want to be able to view the home page with a search bar as well as different available tasks.
   * When I'm on the `/` page:
     * I can view the search bar as well as the tasks.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+      * I can view a home page with tiles that show different categories as well as a price range. 
+      * I can view popular taskers
+
+## Updating booking
+
+* As a logged in user, I want to be able to edit my bookings by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
+  * When I'm on the `/dashboard/tasks/:edit`  pages:
+    * I can click "Edit" to make permanent changes to booking I have booked.
+      * So that I can change date, and fix any errors I make in my FauxTweets.
+
+## Deleting FauxTweets
+
+* As a logged in user, I want to be able to delete my task booking by clicking a Delete button associated with the service on the `/dashboard/tasks/`.
+  * When I'm on the `/dashboard/tasks`  pages:
+    * I can click "Delete" to permanently delete a booking I have created.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
