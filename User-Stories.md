@@ -14,6 +14,9 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 ## Log in
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 > When I'm on the /login page:
+
+
+
 > > * I would like to be able to enter my email and password on a clearly laid out form.
 > > * I would like the website to log me in upon successful completion of the lob-up form.
 > > > * So that I can seamlessly access the site's functionality.
@@ -33,3 +36,27 @@ As a logged in user, I want to log out via an easy to find log out button on the
 > While on any page of the site:
 > > * I can log out of my account and be redirected to a page displaying categories of tasks I can book.
 > > > * So that I can easily log out to keep my information secure.
+
+
+
+
+# Tasks 
+
+## Create a Task
+* As a logged in user, I want to be able to book a service(post?).
+  * When I'm on the `/dashboard` page:
+    * I can book and search a new service.
+      * So that I can complete any tasks that need to be done.
+
+## Viewing Tasks
+ * As a logged in user, I want to be able to view a selection of Taskers.
+  * When I'm on the `/dashboard` page:
+    * I can view the search bar as well as a list of recommended and popular taskers.
+      * So that I can read and interact with the taskers to decide who to hire for the specific task.
+      * I can also view the taskers rating.
+
+
+* As a logged out user, I want to be able to view the home page with a search bar as well as different available tasks.
+  * When I'm on the `/` page:
+    * I can view the search bar as well as the tasks.
+      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
