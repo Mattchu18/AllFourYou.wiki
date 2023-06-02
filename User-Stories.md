@@ -68,7 +68,7 @@
     * I can click "Edit" to make permanent changes to booking I have booked.
       * So that I can change date, and fix any errors I make in my FauxTweets.
 
-## Deleting FauxTweets
+## Deleting Task
 
 * As a logged in user, I want to be able to delete my task booking by clicking a Delete button associated with the service on the `/dashboard/tasks/`.
   * When I'm on the `/dashboard/tasks`  pages:
