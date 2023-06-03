@@ -63,15 +63,22 @@
 
 ## Updating booking
 
-* As a logged in user, I want to be able to edit my bookings by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to edit my bookings by clicking an Edit button associated with the booked task anywhere that the booked task appears.
   * When I'm on the `/dashboard/tasks/:edit` pages:
     * I can click "Edit" to make permanent changes to booking I have booked.
-      * So that I can change date, and fix any errors I make in my FauxTweets.
+      * So that I can change date, and fix any errors I make in my booking.
 
 ## Deleting Task
 
-* As a logged in user, I want to be able to delete my task booking by clicking a Delete button associated with the service on the `/dashboard/tasks/`.
+* As a logged in user, I want to be able to delete my booked task by clicking a Delete button associated with the service on the `/dashboard/tasks/`.
   * When I'm on the `/dashboard/tasks`  pages:
     * I can click "Delete" to permanently delete a booking I have created.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+      * So that when I realize I booked a tasker I didn't mean to I can cancel the booking.
 
+#Reviews
+
+## Create a Review
+* As a logged in user, I want to be able to create a review for a task that was completed.
+  * When I'm on the `/dashboard` page:
+    * I can book and search a new service.
+      * So that I can complete any tasks that need to be done.
