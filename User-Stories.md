@@ -121,6 +121,7 @@
       * I can delete a list of cards that have been added to my account:
         * I can click delete and a modal will appear so I can confirm my delete
 
+
 #Search
 ## Create search
   * The search bar will create a search query for taskers bio, email, city, phone number
