@@ -46,6 +46,7 @@
   * When I'm on the `/` page:
     * I can search for taskers.
       * So that I can book any taskers that are available.
+        * I will go to the taskers page, and if they are available, I can book them.
 
 ## Viewing Tasks
 * As a logged in user, I want to be able to view a selection of Taskers.
@@ -68,7 +69,7 @@
     * I can click "Edit" to make permanent changes to booking I have booked.
       * So that I can change duration, and details I make in my booking.
 
-## Deleting Task
+## Delete Booking
 
 * As a logged in user, I want to be able to delete my booked task by clicking a Delete button associated with the service on the `/bookings/all`.
   * When I'm on the `/bookings/all`  pages:
@@ -81,8 +82,9 @@
 ## Create a Review
 * As a logged in user, I want to be able to create a review for a task that was completed.
   * When I'm on the `/taskers/:taskerId` page:
-    * I can create a review for the tasker if I have booked them before.
-      * Post Review will not appear if I am not a logged in user or if I never booked the tasker before.
+    * I can create a review for the tasker if I have booked them before
+      * Post a review button will be on my bookings and the page for the tasker that I booked.
+      * Post Review will not appear if I am not a logged in user or if I never booked the tasker before or If I left a review already.
 
 ## Read my Reviews
 * As a logged in user, I want to be able to read my reviews.
