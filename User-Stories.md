@@ -121,5 +121,14 @@
       * I can delete a list of cards that have been added to my account:
         * I can click delete and a modal will appear so I can confirm my delete
 
+#Search
+## Create search
+  * The search bar will create a search query for taskers bio, email, city, phone number
+  * The search bar will create a search query for tasks category and description
+  * If results are found the search will return as a tasker's tile with full name, bio, email, city, phone number, profile image, as well as task category and description
+    * The search keyword will be highlighted in the results that populate
+      * If it does not find any results by keyword, it will display a message, "No results found."
 
+## Update Search
+  * A user can add/update keywords to the search
 
