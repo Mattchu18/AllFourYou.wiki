@@ -5,7 +5,7 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
   * When I'm on the /signup page:
-    * I would like to be able to enter my email, username, phone number, zip code, and preferred password on a clearly laid out form.
+    * I would like to be able to enter my email, username, phone number, city, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
 
@@ -35,50 +35,91 @@
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying categories of tasks I can book.
+    * I can log out of my account and be redirected to a search bar page that also displays 3 taskers.
       * So that I can easily log out to keep my information secure.
 
 
-# Tasks 
+# Bookings 
 
-## Create a Task
-* As a logged in user, I want to be able to book a service(post?).
-  * When I'm on the `/dashboard` page:
-    * I can book and search a new service.
-      * So that I can complete any tasks that need to be done.
+## Create a booking
+* As a logged in user, I want to be able to book a tasker.
+  * When I'm on the `/` page:
+    * I can search for taskers.
+      * So that I can book any taskers that are available.
 
 ## Viewing Tasks
 * As a logged in user, I want to be able to view a selection of Taskers.
-  * When I'm on the `/dashboard` page:
+  * When I'm on the `/` page:
     * I can view the search bar as well as a list of recommended and popular taskers.
       * So that I can read and interact with the taskers to decide who to hire for the specific task.
-    * I can also view the taskers rating.
+    * I can also view the taskers star rating.
 
 
-* As a logged out user, I want to be able to view the home page with a search bar as well as different available tasks.
+* As a logged out user, I want to be able to view the home page with a search bar as well as different available taskers.
   * When I'm on the `/` page:
-    * I can view the search bar as well as the tasks.
+    * I can view the search bar as well as the taskers.
     * I can view a home page with tiles that show different categories as well as a price range. 
     * I can view popular taskers
 
 ## Updating booking
 
 * As a logged in user, I want to be able to edit my bookings by clicking an Edit button associated with the booked task anywhere that the booked task appears.
-  * When I'm on the `/dashboard/tasks/:edit` pages:
+  * When I'm on the `/bookings/all` page:
     * I can click "Edit" to make permanent changes to booking I have booked.
-      * So that I can change date, and fix any errors I make in my booking.
+      * So that I can change duration, and details I make in my booking.
 
 ## Deleting Task
 
-* As a logged in user, I want to be able to delete my booked task by clicking a Delete button associated with the service on the `/dashboard/tasks/`.
-  * When I'm on the `/dashboard/tasks`  pages:
+* As a logged in user, I want to be able to delete my booked task by clicking a Delete button associated with the service on the `/bookings/all`.
+  * When I'm on the `/bookings/all`  pages:
     * I can click "Delete" to permanently delete a booking I have created.
+    * A modal will show up to confirm the delete.
       * So that when I realize I booked a tasker I didn't mean to I can cancel the booking.
 
 #Reviews
 
 ## Create a Review
 * As a logged in user, I want to be able to create a review for a task that was completed.
-  * When I'm on the `/dashboard` page:
-    * I can book and search a new service.
-      * So that I can complete any tasks that need to be done.
+  * When I'm on the `/taskers/:taskerId` page:
+    * I can create a review for the tasker if I have booked them before.
+      * Post Review will not appear if I am not a logged in user or if I never booked the tasker before.
+
+## Read my Reviews
+* As a logged in user, I want to be able to read my reviews.
+  * When I'm on the `/reviews` page:
+    * I will be able to see all of my reviews that I had made for taskers
+   
+## Update a Review
+* As a logged in user, I want to be able to update my reviews.
+  * When I'm on the `/reviews/:reviewId` page:
+    * I can click update and a modal will appear so I can update the review text and star rating.
+
+## Delete a Review 
+* As a logged in user, I want to be able to delete my reviews.
+  * When I'm on the `/reviews/:reviewId` page:
+    * I can click delete and a modal will appear so I can confirm my delete
+
+
+# Billing
+## Create a new debit/credit card
+  * As a logged in user, I want to be able to add my credit/debit card info.
+    * When I'm on the `/billing/new` page:
+      * I can add my billing information and credit card details when I click "create"
+
+## Read my Card details
+  * As a logged in user, I can look at my billing information and card details I added
+    * When I'm on the `/billing` page: 
+      * And I do not have any cards added. I will see a link to add my card
+        * This links to `/billing/new`
+      * If I have cards added already: 
+        * I can view a list of cards that have been added to my account that displays:
+          * The card owners full name, last 4 digits of card number
+
+## Delete my Card details
+  * As a logged in user, I can delete cards that have I added
+    * When I'm on the `/billing` page: 
+      * I can delete a list of cards that have been added to my account:
+        * I can click delete and a modal will appear so I can confirm my delete
+
+
+
